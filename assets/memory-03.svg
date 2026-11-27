@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700">
+  <defs><linearGradient id="g" x2=".8" y2="1"><stop stop-color="#d9d3eb"/><stop offset="1" stop-color="#9f89b6"/></linearGradient></defs>
+  <rect width="900" height="700" fill="url(#g)"/><circle cx="170" cy="185" r="140" fill="#fff" opacity=".13"/><circle cx="760" cy="550" r="190" fill="#fff" opacity=".12"/>
+  <g fill="#fff8f7" opacity=".9"><path d="M450 430c-80-57-132-95-132-152 0-40 30-69 69-69 28 0 50 15 63 38 13-23 35-38 63-38 39 0 69 29 69 69 0 57-52 95-132 152z"/><path d="M200 440c0-36 29-65 65-65 18 0 35 8 47 21 12-13 29-21 47-21 36 0 65 29 65 65 0 47-42 78-112 128-70-50-112-81-112-128z" opacity=".55"/></g>
+  <text x="450" y="555" text-anchor="middle" fill="#493d60" font-family="Georgia,serif" font-size="37" font-style="italic">The little things</text>
+  <text x="450" y="606" text-anchor="middle" fill="#493d60" font-family="Arial,sans-serif" font-size="18" letter-spacing="7">ADD YOUR PHOTO</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+  <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#c9d8cc"/><stop offset=".5" stop-color="#e9c8d2"/><stop offset="1" stop-color="#b88cae"/></linearGradient></defs>
+  <rect width="1200" height="700" fill="url(#g)"/>
+  <g fill="#fff" opacity=".18"><circle cx="140" cy="110" r="70"/><circle cx="1040" cy="560" r="180"/><circle cx="750" cy="130" r="100"/></g>
+  <g fill="#fff9f7" opacity=".9"><path d="M600 435c-104-74-171-123-171-197 0-51 39-89 89-89 37 0 65 20 82 49 17-29 45-49 82-49 50 0 89 38 89 89 0 74-67 123-171 197z"/><path d="M285 280l17 38 42 6-30 29 7 42-36-20-37 20 8-42-31-29 43-6z"/><path d="M900 210l13 29 32 5-23 22 5 32-27-15-28 15 6-32-24-22 33-5z"/></g>
+  <text x="600" y="545" text-anchor="middle" fill="#69465f" font-family="Georgia,serif" font-size="42" font-style="italic">Many more chapters to come</text>
+  <text x="600" y="602" text-anchor="middle" fill="#69465f" font-family="Arial,sans-serif" font-size="20" letter-spacing="8">ADD A PHOTO OF YOU TWO</text>
+</svg>
